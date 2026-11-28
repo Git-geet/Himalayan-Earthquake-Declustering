@@ -1,0 +1,61 @@
+{
+  "steps": [
+    {
+      "step": "Remove rows with missing time/latitude/longitude/magnitude",
+      "records_before": 1342,
+      "records_after": 1342,
+      "note": ""
+    },
+    {
+      "step": "Remove impossible coordinates / magnitudes",
+      "records_before": 1342,
+      "records_after": 1342,
+      "note": ""
+    },
+    {
+      "step": "Keep study region 26.0-34.0N, 75.0-86.0E",
+      "records_before": 1342,
+      "records_after": 1342,
+      "note": ""
+    },
+    {
+      "step": "Keep years 2000-2025",
+      "records_before": 1342,
+      "records_after": 1342,
+      "note": ""
+    },
+    {
+      "step": "Keep magnitude >= 3.0",
+      "records_before": 1342,
+      "records_after": 1342,
+      "note": ""
+    },
+    {
+      "step": "Remove duplicate records",
+      "records_before": 1342,
+      "records_after": 1342,
+      "note": ""
+    }
+  ],
+  "initial_records": 1342,
+  "final_records": 1342,
+  "removed_records": 0,
+  "start_time": "2000-01-16 12:00:59.110000",
+  "end_time": "2025-12-14 07:09:44.968000",
+  "duration_days": 9463.797752986111,
+  "magnitude_min": 3.2,
+  "magnitude_max": 7.8,
+  "study_region": {
+    "name": "Western-Central Himalaya and adjoining areas",
+    "lat_min": 26.0,
+    "lat_max": 34.0,
+    "lon_min": 75.0,
+    "lon_max": 86.0,
+    "year_start": 2000,
+    "year_end": 2025,
+    "min_magnitude": 3.0,
+    "source": "USGS ComCat"
+  },
+  "source_file": "Area_B_Earthquake_Catalogue_M3.csv",
+  "source_format": "CSV with header row"
+}

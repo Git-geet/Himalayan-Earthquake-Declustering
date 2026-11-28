@@ -1,0 +1,171 @@
+{
+  "magnitude_bin_width": 0.1,
+  "maximum_curvature_mc": 4.25,
+  "selected_mc": 4.35,
+  "selection_rule": "lowest Mc with R >= 90% (95% level not reached)",
+  "goodness_of_fit_target_percent": 95.0,
+  "goodness_of_fit_R_percent": 90.18218418250467,
+  "n_events_above_mc": 716,
+  "b_value": 1.0256569835112845,
+  "b_uncertainty": 0.0360497043456536,
+  "b_method": "maximum likelihood (Aki 1965; Utsu 1965) with binning correction",
+  "mean_magnitude_above_mc": 4.723430531732419,
+  "a_value": 7.316520900581942,
+  "b_value_least_squares": 0.8879065373574713,
+  "a_value_least_squares": 6.447405150885241,
+  "least_squares_r_squared": 0.945713921290147,
+  "catalogue_min_magnitude": 3.2,
+  "catalogue_max_magnitude": 7.8,
+  "reference_magnitude_m0": 4.3,
+  "reference_magnitude_note": "m0 is the lower edge of the first complete magnitude bin (Mc - bin_width/2), never below the catalogue's hard lower cut-off.  The M >= 3.0 catalogue limit is therefore not adopted automatically: it is only used when the estimated completeness magnitude reaches it.",
+  "goodness_of_fit_table": [
+    {
+      "mc": 3.25,
+      "n_events": 1342,
+      "b_value": 0.3905746588356773,
+      "a_value": 4.397120157048924,
+      "R_percent": 60.59286467362561
+    },
+    {
+      "mc": 3.3499999999999996,
+      "n_events": 1337,
+      "b_value": 0.4272454140648859,
+      "a_value": 4.557403544379352,
+      "R_percent": 62.765103375370316
+    },
+    {
+      "mc": 3.45,
+      "n_events": 1331,
+      "b_value": 0.4692342786454889,
+      "a_value": 4.743036316801612,
+      "R_percent": 65.33014931788811
+    },
+    {
+      "mc": 3.55,
+      "n_events": 1318,
+      "b_value": 0.5105073638900972,
+      "a_value": 4.932216552067835,
+      "R_percent": 67.83201132399151
+    },
+    {
+      "mc": 3.6500000000000004,
+      "n_events": 1279,
+      "b_value": 0.5536331922279414,
+      "a_value": 5.12763169611064,
+      "R_percent": 69.79970988117444
+    },
+    {
+      "mc": 3.75,
+      "n_events": 1224,
+      "b_value": 0.6054907788185141,
+      "a_value": 5.35837183837897,
+      "R_percent": 71.74960874424185
+    },
+    {
+      "mc": 3.8499999999999996,
+      "n_events": 1168,
+      "b_value": 0.6764767853658346,
+      "a_value": 5.671878466434843,
+      "R_percent": 74.57423403018704
+    },
+    {
+      "mc": 3.95,
+      "n_events": 1123,
+      "b_value": 0.7677535282882066,
+      "a_value": 6.083006192999875,
+      "R_percent": 78.9108198820646
+    },
+    {
+      "mc": 4.05,
+      "n_events": 1076,
+      "b_value": 0.8424824101104869,
+      "a_value": 6.4438660322778425,
+      "R_percent": 83.5917333001662
+    },
+    {
+      "mc": 4.15,
+      "n_events": 972,
+      "b_value": 0.9183565778868361,
+      "a_value": 6.798846063156645,
+      "R_percent": 86.86018607307363
+    },
+    {
+      "mc": 4.25,
+      "n_events": 854,
+      "b_value": 0.976432987008506,
+      "a_value": 7.081298065475156,
+      "R_percent": 89.20392305060497
+    },
+    {
+      "mc": 4.35,
+      "n_events": 716,
+      "b_value": 1.0256569835112845,
+      "a_value": 7.316520900581942,
+      "R_percent": 90.18218418250467
+    },
+    {
+      "mc": 4.45,
+      "n_events": 583,
+      "b_value": 1.0594795379481097,
+      "a_value": 7.480352498628102,
+      "R_percent": 89.73313446958716
+    },
+    {
+      "mc": 4.55,
+      "n_events": 460,
+      "b_value": 1.10888882865308,
+      "a_value": 7.708202002053088,
+      "R_percent": 90.05705026054399
+    },
+    {
+      "mc": 4.65,
+      "n_events": 364,
+      "b_value": 1.1004635986433213,
+      "a_value": 7.6782571173405,
+      "R_percent": 84.93453078243888
+    },
+    {
+      "mc": 4.75,
+      "n_events": 269,
+      "b_value": 1.123269856045504,
+      "a_value": 7.765284096218551,
+      "R_percent": 86.75750062284264
+    },
+    {
+      "mc": 4.85,
+      "n_events": 205,
+      "b_value": 1.1899491420426078,
+      "a_value": 8.083007199962402,
+      "R_percent": 86.37156325844244
+    },
+    {
+      "mc": 4.95,
+      "n_events": 161,
+      "b_value": 1.2012833770413416,
+      "a_value": 8.15317859238649,
+      "R_percent": 80.60365300652634
+    },
+    {
+      "mc": 5.05,
+      "n_events": 118,
+      "b_value": 1.0836252464857525,
+      "a_value": 7.544189502059176,
+      "R_percent": 70.90607181552964
+    },
+    {
+      "mc": 5.15,
+      "n_events": 77,
+      "b_value": 0.9563479523776289,
+      "a_value": 6.811682679917272,
+      "R_percent": 71.03516229809568
+    },
+    {
+      "mc": 5.25,
+      "n_events": 51,
+      "b_value": 0.8657032861858851,
+      "a_value": 6.252512428573834,
+      "R_percent": 75.74946297311492
+    }
+  ],
+  "n_catalogue_events": 1342
+}

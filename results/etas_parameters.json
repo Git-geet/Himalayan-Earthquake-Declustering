@@ -1,0 +1,78 @@
+{
+  "parameter_names": [
+    "mu",
+    "A",
+    "alpha",
+    "c",
+    "p",
+    "D",
+    "q",
+    "gamma"
+  ],
+  "parameters": {
+    "mu": 0.03505603774562976,
+    "A": 0.4113935316998145,
+    "alpha": 1.3597051663637536,
+    "c": 0.011279608151810321,
+    "p": 1.0820735099312702,
+    "D": 9.375566929112468,
+    "q": 2.4837640004932697,
+    "gamma": 0.795672412035483
+  },
+  "parameter_units": {
+    "mu": "events/day (whole region)",
+    "A": "-",
+    "alpha": "-",
+    "c": "days",
+    "p": "-",
+    "D": "km",
+    "q": "-",
+    "gamma": "-"
+  },
+  "standard_errors": {
+    "mu": 0.002167458641381311,
+    "A": 0.06783589806683508,
+    "alpha": 0.0720033777380327,
+    "c": 0.00359675312598177,
+    "p": 0.01981816178003591,
+    "D": 1.604725243350055,
+    "q": 0.3142701532879239,
+    "gamma": 0.13848439525005332
+  },
+  "log_likelihood": -9670.753272723365,
+  "aic": 19357.50654544673,
+  "branching_ratio": 0.9696747103734474,
+  "n_events_used": 716,
+  "reference_magnitude_m0": 4.3,
+  "b_value": 1.0256569835112845,
+  "duration_days": 9459.760655416667,
+  "study_region": {
+    "name": "Western-Central Himalaya and adjoining areas",
+    "lat_min": 26.0,
+    "lat_max": 34.0,
+    "lon_min": 75.0,
+    "lon_max": 86.0,
+    "year_start": 2000,
+    "year_end": 2025,
+    "min_magnitude": 3.0,
+    "source": "USGS ComCat"
+  },
+  "time_unit": "days",
+  "distance_unit": "km",
+  "model": "2-D ETAS, 8 parameters, Zhuang-normalised Omori-Utsu temporal kernel and power-law spatial kernel with magnitude-dependent scale length",
+  "background_model": "spatially varying background estimated once by a Gaussian kernel density estimate of the epicentres and held fixed (labelled adaptation of the paper's iteratively re-estimated background)",
+  "background_mode": "kde",
+  "boundary_correction": true,
+  "constraints": "alpha < beta and branching ratio < 0.97 enforced through the parameter transformation",
+  "optimizer": "scipy L-BFGS-B in a transformed parameter space, multi-start",
+  "n_starts": 2,
+  "converged": true,
+  "parameters_at_bounds": [
+    "branching ratio at its upper bound"
+  ],
+  "notes": [
+    "The fit is close to a parameter bound (branching ratio at its upper bound). The corresponding parameters are constrained by the bound rather than freely determined by the data, which is expected for a catalogue of this size."
+  ],
+  "expected_total_events": 10935.484233942641,
+  "magnitude_analysis_source": "results/magnitude_analysis.json"
+}

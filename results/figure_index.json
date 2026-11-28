@@ -1,0 +1,56 @@
+{
+  "figures": [
+    {
+      "file": "fig01_original_catalogue_map.png",
+      "description": "Map of all earthquakes in the cleaned catalogue"
+    },
+    {
+      "file": "fig02_background_map.png",
+      "description": "Map of the earthquakes classified as background"
+    },
+    {
+      "file": "fig03_triggered_map.png",
+      "description": "Map of the earthquakes classified as triggered"
+    },
+    {
+      "file": "fig04_annual_frequency_original_vs_declustered.png",
+      "description": "Annual counts of the original, background and triggered populations"
+    },
+    {
+      "file": "fig05_magnitude_frequency_comparison.png",
+      "description": "Cumulative magnitude-frequency curves of the original, background and triggered sets"
+    },
+    {
+      "file": "fig06_model_performance.png",
+      "description": "Accuracy, precision, recall and F1 on the training and testing synthetic catalogues"
+    },
+    {
+      "file": "fig07_confusion_matrix.png",
+      "description": "Confusion matrix of the Random Forest on the synthetic test catalogues"
+    },
+    {
+      "file": "fig08_feature_importance.png",
+      "description": "Importance of the NND features in the trained Random Forest"
+    },
+    {
+      "file": "fig09_method_comparison.png",
+      "description": "Comparison of ML, NND and stochastic declustering: populations and Poisson tests"
+    },
+    {
+      "file": "fig10_magnitude_time.png",
+      "description": "Magnitude-time diagram coloured by the ML background/triggered classification"
+    },
+    {
+      "file": "fig11_nnd_eta_distribution.png",
+      "description": "Distribution of log10(eta1) with the two-component mixture threshold"
+    },
+    {
+      "file": "fig12_gr_background_vs_triggered.png",
+      "description": "Gutenberg-Richter fits for the background and triggered populations (ML)"
+    },
+    {
+      "file": "fig13_etas_kernels.png",
+      "description": "Fitted ETAS productivity, Omori-Utsu and spatial kernels"
+    }
+  ]
+}

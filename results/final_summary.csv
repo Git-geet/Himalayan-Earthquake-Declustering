@@ -1,0 +1,48 @@
+category,item,value,unit
+data,records read,1342,
+data,records after cleaning,1342,
+data,records removed,0,
+magnitude,magnitude of completeness Mc,4.35,
+magnitude,b-value,1.0256569835112845,
+magnitude,b-value uncertainty,0.0360497043456536,
+magnitude,a-value,7.316520900581942,
+magnitude,reference magnitude m0,4.3,
+ETAS,parameter mu,0.03505603774562976,events/day (whole region)
+ETAS,parameter A,0.4113935316998145,-
+ETAS,parameter alpha,1.3597051663637536,-
+ETAS,parameter c,0.011279608151810321,days
+ETAS,parameter p,1.0820735099312702,-
+ETAS,parameter D,9.375566929112468,km
+ETAS,parameter q,2.4837640004932697,-
+ETAS,parameter gamma,0.795672412035483,-
+synthetic,catalogues simulated,200,
+synthetic,training catalogues,100,
+synthetic,testing catalogues,100,
+classifier,training accuracy,1.0,
+classifier,testing accuracy,0.9413602941176471,
+classifier,testing precision,0.9526284010026898,
+classifier,testing recall,0.9539200058630609,
+classifier,testing F1,0.9532737659293979,
+classifier,per-catalogue mean accuracy,0.9403709613682364,
+declustering,background earthquakes,218,
+declustering,triggered earthquakes,498,
+declustering,background percent,30.446927374301676,%
+declustering,triggered percent,69.55307262569832,%
+comparison,Supervised ML (Random Forest): background events,218,
+comparison,Supervised ML (Random Forest): triggered events,498,
+comparison,Nearest-neighbour distance (threshold): background events,779,
+comparison,Nearest-neighbour distance (threshold): triggered events,563,
+comparison,Stochastic declustering (ETAS): background events,339,
+comparison,Stochastic declustering (ETAS): triggered events,377,
+validation,ML: synthetic accuracy,0.9412798713235294,
+validation,ML: synthetic F1,0.9532887942458668,
+validation,NND: synthetic accuracy,0.8197954963235294,
+validation,NND: synthetic F1,0.8327450708580812,
+validation,Stochastic: synthetic accuracy,0.9056985294117647,
+validation,Stochastic: synthetic F1,0.9228281308762692,
+validation,ML: KS p-value,0.8524903325564714,
+validation,ML: Brown-Zhao p-value,0.8149961585359828,
+validation,NND: KS p-value,0.00013643739413222463,
+validation,NND: Brown-Zhao p-value,6.013714180648363e-06,
+validation,Stochastic: KS p-value,0.5989590488554255,
+validation,Stochastic: Brown-Zhao p-value,0.7954071531707751,

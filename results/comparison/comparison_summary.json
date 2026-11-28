@@ -1,0 +1,137 @@
+{
+  "methods": {
+    "ml": "Supervised ML (Random Forest)",
+    "nnd": "Nearest-neighbour distance (threshold)",
+    "sd": "Stochastic declustering (ETAS)"
+  },
+  "n_events": 1342,
+  "reference_magnitude_m0": 4.3,
+  "nnd_threshold": {
+    "threshold_log10_eta": -0.008302830451275778,
+    "component_means": [
+      -1.5161854054470165,
+      1.7131425126769093
+    ],
+    "component_weights": [
+      0.46197268921489915,
+      0.5380273107851009
+    ],
+    "component_variances": [
+      1.5857328441758463,
+      0.6034967165505477
+    ],
+    "separation": 3.229327918123926,
+    "method": "two-component Gaussian mixture on log10(eta1); threshold = minimum of the mixture density between the two component means (saddle point)",
+    "rule": "triggered if log10(eta1) <= threshold, background otherwise"
+  },
+  "counts": {
+    "ml": {
+      "n_background": 218,
+      "n_triggered": 498,
+      "n_classified": 716,
+      "background_percent": 30.446927374301676,
+      "triggered_percent": 69.55307262569832
+    },
+    "nnd": {
+      "n_background": 779,
+      "n_triggered": 563,
+      "n_classified": 1342,
+      "background_percent": 58.04769001490313,
+      "triggered_percent": 41.95230998509687
+    },
+    "sd": {
+      "n_background": 339,
+      "n_triggered": 377,
+      "n_classified": 716,
+      "background_percent": 47.3463687150838,
+      "triggered_percent": 52.6536312849162
+    }
+  },
+  "b_values": {
+    "ml": {
+      "all": {
+        "b": 1.1001020626998117,
+        "b_uncertainty": 0.03786614550480066,
+        "n": 716,
+        "mean_magnitude": 4.644776536312849
+      },
+      "background": {
+        "b": 1.1864185094600126,
+        "b_uncertainty": 0.07678900738773947,
+        "n": 218,
+        "mean_magnitude": 4.616055045871559
+      },
+      "triggered": {
+        "b": 1.066147352794143,
+        "b_uncertainty": 0.04329133769679386,
+        "n": 498,
+        "mean_magnitude": 4.657349397590361
+      }
+    },
+    "nnd": {
+      "all": {
+        "b": 1.1001020626998117,
+        "b_uncertainty": 0.03786614550480066,
+        "n": 716,
+        "mean_magnitude": 4.644776536312849
+      },
+      "background": {
+        "b": 1.1489863666703346,
+        "b_uncertainty": 0.05452020765783371,
+        "n": 411,
+        "mean_magnitude": 4.627980535279805
+      },
+      "triggered": {
+        "b": 1.0404510013391872,
+        "b_uncertainty": 0.05180494304923379,
+        "n": 305,
+        "mean_magnitude": 4.667409836065573
+      }
+    },
+    "sd": {
+      "all": {
+        "b": 1.1001020626998117,
+        "b_uncertainty": 0.03786614550480066,
+        "n": 716,
+        "mean_magnitude": 4.644776536312849
+      },
+      "background": {
+        "b": 1.115769832248596,
+        "b_uncertainty": 0.05807099879592942,
+        "n": 339,
+        "mean_magnitude": 4.639233038348083
+      },
+      "triggered": {
+        "b": 1.0863845775165946,
+        "b_uncertainty": 0.04973908113529428,
+        "n": 377,
+        "mean_magnitude": 4.649761273209549
+      }
+    }
+  },
+  "agreement": {
+    "ml_vs_nnd": {
+      "agreement_percent": 72.76536312849163,
+      "cohens_kappa": 0.48511623790417746,
+      "background_jaccard": 0.5266990291262136,
+      "n_compared": 716
+    },
+    "ml_vs_sd": {
+      "agreement_percent": 80.58659217877096,
+      "cohens_kappa": 0.6035026772055074,
+      "background_jaccard": 0.6005747126436781,
+      "n_compared": 716
+    },
+    "nnd_vs_sd": {
+      "agreement_percent": 86.31284916201118,
+      "cohens_kappa": 0.7283910475261475,
+      "background_jaccard": 0.7688679245283019,
+      "n_compared": 716
+    }
+  },
+  "notes": [
+    "The NND background/triggered split depends on the estimated threshold, which is itself data driven (Gaussian mixture saddle point).",
+    "Stochastic declustering is a random thinning; a different random seed changes the individual labels although the expected counts stay the same.",
+    "b-values are computed with the maximum-likelihood estimator at m0 and are only indicative because each subset is much smaller than the full catalogue."
+  ]
+}

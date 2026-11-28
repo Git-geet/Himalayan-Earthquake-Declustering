@@ -1,0 +1,244 @@
+{
+  "synthetic_test": {
+    "n_catalogues": 100,
+    "n_events": 87040,
+    "methods": {
+      "ml": {
+        "n_events": 87040,
+        "accuracy": 0.9412798713235294,
+        "precision": 0.9510376016630804,
+        "recall": 0.9555506696714854,
+        "f1": 0.9532887942458668,
+        "confusion_matrix": [
+          [
+            29776,
+            2685
+          ],
+          [
+            2426,
+            52153
+          ]
+        ],
+        "true_background": 32461,
+        "true_triggered": 54579,
+        "background_accuracy": 0.9172853578139922,
+        "triggered_accuracy": 0.9555506696714854,
+        "classification_report": {
+          "0": {
+            "precision": 0.9246630644059375,
+            "recall": 0.9172853578139922,
+            "f1-score": 0.9209594358443004,
+            "support": 32461.0
+          },
+          "1": {
+            "precision": 0.9510376016630804,
+            "recall": 0.9555506696714854,
+            "f1-score": 0.9532887942458668,
+            "support": 54579.0
+          },
+          "accuracy": 0.9412798713235294,
+          "macro avg": {
+            "precision": 0.9378503330345089,
+            "recall": 0.9364180137427388,
+            "f1-score": 0.9371241150450835,
+            "support": 87040.0
+          },
+          "weighted avg": {
+            "precision": 0.9412013901062777,
+            "recall": 0.9412798713235294,
+            "f1-score": 0.9412317710028376,
+            "support": 87040.0
+          }
+        },
+        "per_catalogue": {
+          "n_catalogues": 100,
+          "mean_accuracy": 0.9403016143305841,
+          "std_accuracy": 0.01071183857615854,
+          "min_accuracy": 0.9109874826147427,
+          "max_accuracy": 0.9664292980671414
+        }
+      },
+      "nnd": {
+        "n_events": 87040,
+        "accuracy": 0.8197954963235294,
+        "precision": 0.9960969387755102,
+        "recall": 0.7154216823320325,
+        "f1": 0.8327450708580812,
+        "confusion_matrix": [
+          [
+            32308,
+            153
+          ],
+          [
+            15532,
+            39047
+          ]
+        ],
+        "true_background": 32461,
+        "true_triggered": 54579,
+        "background_accuracy": 0.9952866516743168,
+        "triggered_accuracy": 0.7154216823320325,
+        "classification_report": {
+          "0": {
+            "precision": 0.6753344481605351,
+            "recall": 0.9952866516743168,
+            "f1-score": 0.804672420019676,
+            "support": 32461.0
+          },
+          "1": {
+            "precision": 0.9960969387755102,
+            "recall": 0.7154216823320325,
+            "f1-score": 0.8327450708580812,
+            "support": 54579.0
+          },
+          "accuracy": 0.8197954963235294,
+          "macro avg": {
+            "precision": 0.8357156934680227,
+            "recall": 0.8553541670031747,
+            "f1-score": 0.8187087454388786,
+            "support": 87040.0
+          },
+          "weighted avg": {
+            "precision": 0.8764706611117612,
+            "recall": 0.8197954963235294,
+            "f1-score": 0.8222755589225863,
+            "support": 87040.0
+          }
+        },
+        "per_catalogue": {
+          "n_catalogues": 100,
+          "mean_accuracy": 0.8200349338130742,
+          "std_accuracy": 0.015545702619877463,
+          "min_accuracy": 0.7901785714285714,
+          "max_accuracy": 0.8565488565488566
+        }
+      },
+      "sd": {
+        "n_events": 87040,
+        "accuracy": 0.9056985294117647,
+        "precision": 0.9477607616693382,
+        "recall": 0.8991736748566298,
+        "f1": 0.9228281308762692,
+        "confusion_matrix": [
+          [
+            29756,
+            2705
+          ],
+          [
+            5503,
+            49076
+          ]
+        ],
+        "true_background": 32461,
+        "true_triggered": 54579,
+        "background_accuracy": 0.9166692338498506,
+        "triggered_accuracy": 0.8991736748566298,
+        "classification_report": {
+          "0": {
+            "precision": 0.8439263734082079,
+            "recall": 0.9166692338498506,
+            "f1-score": 0.8787950383933846,
+            "support": 32461.0
+          },
+          "1": {
+            "precision": 0.9477607616693382,
+            "recall": 0.8991736748566298,
+            "f1-score": 0.9228281308762692,
+            "support": 54579.0
+          },
+          "accuracy": 0.9056985294117647,
+          "macro avg": {
+            "precision": 0.895843567538773,
+            "recall": 0.9079214543532401,
+            "f1-score": 0.9008115846348269,
+            "support": 87040.0
+          },
+          "weighted avg": {
+            "precision": 0.9090364041630818,
+            "recall": 0.9056985294117647,
+            "f1-score": 0.9064062763830831,
+            "support": 87040.0
+          }
+        },
+        "per_catalogue": {
+          "n_catalogues": 100,
+          "mean_accuracy": 0.9048728289524098,
+          "std_accuracy": 0.011577897319229279,
+          "min_accuracy": 0.8611111111111112,
+          "max_accuracy": 0.9326530612244898
+        }
+      }
+    }
+  },
+  "poisson_tests_real_catalogue": {
+    "ml": {
+      "n_background": 218,
+      "ks": {
+        "n_events": 218,
+        "statistic": 0.04049697440701583,
+        "p_value": 0.8524903325564714,
+        "reject_null": false,
+        "note": "null hypothesis: background times are a homogeneous Poisson process"
+      },
+      "brown_zhao": {
+        "n_events": 218,
+        "n_bins": 100,
+        "statistic": 86.29911104929354,
+        "degrees_of_freedom": 99,
+        "p_value": 0.8149961585359828,
+        "reject_null": false,
+        "note": "null hypothesis: background times are a homogeneous Poisson process"
+      }
+    },
+    "nnd": {
+      "n_background": 779,
+      "ks": {
+        "n_events": 779,
+        "statistic": 0.07821126142157636,
+        "p_value": 0.00013643739413222463,
+        "reject_null": true,
+        "note": "null hypothesis: background times are a homogeneous Poisson process"
+      },
+      "brown_zhao": {
+        "n_events": 779,
+        "n_bins": 100,
+        "statistic": 173.06137126194434,
+        "degrees_of_freedom": 99,
+        "p_value": 6.013714180648363e-06,
+        "reject_null": true,
+        "note": "null hypothesis: background times are a homogeneous Poisson process"
+      }
+    },
+    "sd": {
+      "n_background": 339,
+      "ks": {
+        "n_events": 339,
+        "statistic": 0.04116673832260642,
+        "p_value": 0.5989590488554255,
+        "reject_null": false,
+        "note": "null hypothesis: background times are a homogeneous Poisson process"
+      },
+      "brown_zhao": {
+        "n_events": 339,
+        "n_bins": 100,
+        "statistic": 87.21576118141081,
+        "degrees_of_freedom": 99,
+        "p_value": 0.7954071531707751,
+        "reject_null": false,
+        "note": "null hypothesis: background times are a homogeneous Poisson process"
+      }
+    }
+  },
+  "significance_level": 0.05,
+  "test_definitions": {
+    "ks": "Kolmogorov-Smirnov test of rescaled background times u_i = (t_i - t_min)/(t_max - t_min) against Uniform(0,1)",
+    "brown_zhao": "Brown-Zhao statistic 4*sum(Y_k - mean(Y))^2 with Y_k = sqrt(N_k + 3/8), chi-square distribution with n_bins - 1 degrees of freedom"
+  },
+  "limitations": [
+    "Both Poisson tests operate on the aggregate temporal distribution, not on individual labels; passing them does not prove that every event is classified correctly.",
+    "The tests have low power for catalogues of a few thousand events.",
+    "Rescaling with the minimum and maximum background time is itself sensitive to the largest gaps in the background catalogue.",
+    "The synthetic test labels are only as realistic as the fitted ETAS model; model error propagates into the measured accuracy.",
+    "Stochastic declustering is random: a different seed gives different labels and slightly different scores."
+  ]
+}
